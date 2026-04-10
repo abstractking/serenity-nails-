@@ -19,7 +19,7 @@
 .container {
   max-width: var(--container-max);
   margin: 0 auto;
-  padding: var(--spacing-md) var(--container-padding);
+  padding: 0.75rem var(--container-padding);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -40,7 +40,7 @@
 
 .navLinks {
   display: flex;
-  gap: var(--spacing-xl);
+  gap: var(--spacing-md);
   align-items: center;
 }
 

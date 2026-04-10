@@ -12,7 +12,7 @@
 
 /* Sizes */
 .sm {
-  padding: var(--spacing-xs) var(--spacing-lg);
+  padding: var(--spacing-xs) var(--spacing-md);
   font-size: var(--font-size-sm);
 }
 
