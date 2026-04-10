@@ -88,8 +88,8 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: '4',
-    imageUrl: 'https://images.unsplash.com/photo-1595475207225-428b62bda831?w=800&q=80',
-    alt: 'Soft pink gel manicure',
+    imageUrl: 'https://images.unsplash.com/photo-1604902396830-aca29e19b067?w=800&q=80',
+    alt: 'Nail technician applying gel polish',
     category: 'Manicures'
   },
   {
